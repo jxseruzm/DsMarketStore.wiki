@@ -1,0 +1,1 @@
+En esta pagina se verá el clustering de tiendas y productos
